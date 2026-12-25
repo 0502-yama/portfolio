@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: #333;
+  background: #faf7f2;
+}
+.site-header {
+  background: #2f3e46;
+  color: #fff;
+  padding: 18px 24px;
+}
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+section {
+  max-width: 960px;
+  margin:0 auto;
+  padding: 40px 20px;
+}
+.intro h1 {
+  font-size: 28px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+.cards {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.work-link {
+  display: inline-block;
+  margin-top: 12px;
+  background: #2f3e46;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.skill-list {
+  line-height: 2;
+}
+.site-footer {
+  background: #2f3e46;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+@media(max-width:640px){
+  .cards{
+    grid-template-columns: 1fr;
+  }
+}
