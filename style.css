@@ -51,6 +51,12 @@ section {
   text-align: center;
   padding: 20px;
 }
+.work-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
 @media(max-width:640px){
   .cards{
     grid-template-columns: 1fr;
