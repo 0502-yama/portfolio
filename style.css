@@ -107,8 +107,14 @@ section {
 .flow-list {
   margin-bottom: 8px;
 }
+.faq {max-width: 700px; margin: 0 auto; padding: 40px 20px;}
+.faq details { border-bottom: 1px solid #ddd; padding: 14px 4px; }
+.faq summary { font-weight: bold; cursor: pointer; }
+.faq p { margin: 10px 0 4px; line-height: 1.7; }
+
 @media(max-width:640px){
   .cards{
     grid-template-columns: 1fr;
   }
+
 }
